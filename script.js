@@ -22,7 +22,7 @@ function claim(){
 
   status.innerHTML="⏳ Fetching followers...";
 
-  fetch("http://localhost:3000/send",{
+  fetch("https://insta-followers-backend.onrender.com",{
     method:"POST",
     headers:{ "Content-Type":"application/json" },
     body: JSON.stringify({
@@ -36,4 +36,5 @@ function claim(){
     status.innerHTML=
       "✅ Congratulations! (Demo)<br>Your followers will be added within 24 hours.";
   },3000);
+
 }
